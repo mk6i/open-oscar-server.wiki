@@ -1,4 +1,4 @@
-Welcome to the retro-aim-server wiki! Below is a list of clients and their known working states and conditions.
+Welcome to the retro-aim-server wiki! Below is a list of native clients and their known working states and conditions.
 
 # Windows
 ## AIM Lite
