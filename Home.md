@@ -3,7 +3,9 @@ Welcome to the retro-aim-server wiki! Below is a list of clients and their known
 # Windows
 ## AIM Lite
 Download : https://archive.org/download/90-2000s-software
+
 Status : 
+
 Notes : 
 
 ## AOL Instant Messenger 1.0
