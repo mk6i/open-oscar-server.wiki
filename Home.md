@@ -63,7 +63,7 @@ Notes :
 ## Pidgin 2.12.0
 Download : https://sourceforge.net/projects/pidgin/files/Pidgin/2.12.0/
 
-Status : Can log in, can send messages, but can't receive messages. Tracked in bug https://github.com/mk6i/retro-aim-server/issues/31
+Status : Works
 
 Notes : 
 
