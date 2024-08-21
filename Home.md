@@ -53,7 +53,7 @@ Notes :
 # Mac
 ## iChat AV 3.1.9
 
-Download : _built-in_
+Download : _built-in Mac OS X 10.4.11_
 
 Status : Works
 
