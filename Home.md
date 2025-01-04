@@ -4,7 +4,7 @@ Welcome to the retro-aim-server wiki! Below is a list of native clients and thei
 ## AIM Lite
 Download : https://archive.org/download/90-2000s-software
 
-Status : 
+Status : Works
 
 Notes : 
 
