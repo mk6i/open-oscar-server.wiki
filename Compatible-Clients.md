@@ -3,6 +3,7 @@
 This page lists AIM and ICQ clients confirmed to work (or partially work) with Retro AIM Server.  
 If you test others, please update this matrix or open an issue with your results.
 
+Most of these results are directly from spz2020 and his great contribution to the wiki.
 ---
 
 ## 🪟 Windows
