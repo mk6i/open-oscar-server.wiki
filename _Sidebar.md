@@ -1,10 +1,10 @@
 # Retro AIM Server Wiki
 
 - [[Home]]
-- [[Compatible-Clients|Compatible Clients]]
-- [[DNS-Addresses|DNS Addresses]]
-- [[News-Ticker-Modifications|News Ticker Modifications]]
-- [[Public-RAS-Instances|Public RAS Instances]]
+- [[Compatible Clients|Compatible Clients]]
+- [[DNS Addresses|DNS Addresses]]
+- [[News Ticker Modifications|News Ticker Modifications]]
+- [[Public RAS Instances|Public RAS Instances]]
 
 ---
 
