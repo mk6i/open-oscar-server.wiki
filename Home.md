@@ -1,70 +1,43 @@
-Welcome to the retro-aim-server wiki! Below is a list of native clients and their known working states and conditions.
+# Welcome to Retro AIM Server
 
-# Windows
-## AIM Lite
-Download : https://archive.org/download/90-2000s-software
+Retro AIM Server (RAS) is an open-source implementation of AOL Instant Messenger’s classic OSCAR protocol, bringing legacy AIM and ICQ clients back to life.  
+- Note: This project is independent and [not affiliated with AOL or Yahoo](https://github.com/mk6i/retro-aim-server).
+---
 
-Status : Works
+## ✨ Features
 
-Notes : 
+- Full AIM / ICQ server compatibility
+- Supports most AIM 1.x – 7.x clients and ICQ 2000b
+- TOC and OSCAR protocol support
+- Buddy lists, presence, away messages, and privacy controls
+- File transfer and chat room support
 
-## AOL Instant Messenger 1.0
-Download : https://archive.org/download/90-2000s-software
+---
 
-Status : 
+## 🧠 Project Goals
 
-Notes : 
+Retro AIM Server aims to:
+- Preserve access to classic instant messaging experiences  
+- Provide a reliable backend for community-run servers  
+- Encourage experimentation, documentation, and education around legacy network protocols
 
-## AOL Instant Messenger 3.0
-Download : https://archive.org/download/90-2000s-software
+---
 
-Status : 
+## 📚 Wiki Overview
 
-Notes : 
+| Page | Description |
+|------|--------------|
+| [Compatible Clients](Compatible-Clients) | Known working AIM/ICQ clients and notes |
+| [DNS Addresses](DNS-Addresses) | Hostnames and DNS configurations for AIM/iChat |
+| [News Ticker Modifications](News-Ticker-Modifications) | How to modify and broadcast ticker messages |
+| [Public RAS Instances](Public-RAS-Instances) | List of active public servers |
+| (More to come) | Setup guides, troubleshooting, developer info |
 
-## AOL Instant Messenger 4.8
-Download : https://archive.org/download/90-2000s-software
+---
 
-Status : 
+## 🧩 Get Involved
 
-Notes : 
-
-## AOL Instant Messenger 513036
-Download : https://archive.org/details/aim513036
-
-Status : Fully works. 
-
-Notes : Windows XP
-
-## AOL Instant Messenger 502829
-Download : http://www.oldversion.com/windows/aol-instant-messenger-5-0-2829
-
-Status : Fully works.
-
-Notes : Windows 10/11 with XP compatible mode
-
-## AIM Pro
-Download : https://archive.org/download/90-2000s-software
-
-Status : 
-
-Notes : 
-
-# Mac
-## iChat AV 3.1.9
-
-Download : _built-in Mac OS X 10.4.11_
-
-Status : Works
-
-Notes : 
-
-# Linux
-## Pidgin 2.12.0
-Download : https://sourceforge.net/projects/pidgin/files/Pidgin/2.12.0/
-
-Status : Works
-
-Notes : 
-
-`./configure --prefix=/usr --sysconfdir=/etc --with-gstreamer=1.0 --disable-avahi --disable-gtkspell --disable-meanwhile --disable-idn --disable-nm --disable-vv --disable-tcl --disable-dbus --disable-perl`
+- Clone the repo: `git clone https://github.com/mk6i/retro-aim-server.git`
+- Open issues for bugs, feature requests, or client reports
+- Contribute to the Wiki to document findings and configs
+- Join the broader AIM revival community (Retro AIM Server Discord)
