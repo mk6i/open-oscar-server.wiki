@@ -60,8 +60,8 @@ address=/browser.cdn.aol.com/172.23.0.20
 
 While not strictly required, you can publish SRV records for clarity and auto-detection:
 
-- `_oscar._tcp.example.com.  0 0 5190 login.oscar.example.com.`
-- `_icq._tcp.example.com.    0 0 5190 login.icq.example.com.`
+- `_oscar._tcp.example.com.  0 0 5190 login.oscar.example.com`
+- `_icq._tcp.example.com.    0 0 5190 login.icq.example.com`
 
 This allows some clients to locate your OSCAR service automatically.
 
