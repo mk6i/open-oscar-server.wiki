@@ -72,6 +72,8 @@ Some of these results come from the **CursedSilicon** AIM Clients page, which ma
 
 ## 🧪 Untested / Unknown
 
+If you’d like to contribute by testing one of these clients below, please record your results and notes in the appropriate row, and add the row to the most appropriate category above. 
+
 | Client | Platform | Works? | Notes | Tested By |
 |---------|-----------|--------|-------|-----------|
 | Adium X 0.89.1 | macOS 10.6 | — | Failed to launch | **CursedSilicon** |
