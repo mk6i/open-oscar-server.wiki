@@ -4,7 +4,7 @@ This page lists AIM and ICQ clients confirmed to work (or partially work) with R
 
 If you test others, please update this matrix or open an issue with your results.  
 
-Some of these results come from the **CursedSilicon** AIM Clients page, which maintains a test list for their CGHMN network. We appreciate their efforts. 
+Some of these results come from the **[CursedSilicon](https://wiki.cursedsilicon.net/wiki/AIM_Clients)** AIM Clients page, which maintains a test list for their CGHMN network. We appreciate their efforts. 
 
 ---
 
