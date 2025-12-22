@@ -3,7 +3,6 @@
 - [[Home]]
 - [[Compatible Clients|Compatible Clients]]
 - [[DNS Addresses|DNS Addresses]]
-- [[News Ticker Modifications|News Ticker Modifications]]
 
 ---
 
