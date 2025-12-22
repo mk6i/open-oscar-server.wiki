@@ -1,6 +1,6 @@
 # DNS Addresses
 
-This page documents known AIM and iChat DNS hostnames that can be redirected to a Retro AIM Server instance to enable legacy client compatibility.
+This page documents known AIM and iChat DNS hostnames that can be redirected to a Open OSCAR Server instance to enable legacy client compatibility.
 
 These overrides were contributed by CursedSilicon (Issue #122) and tested successfully with AIM 6.1 and Apple iChat.
 
@@ -22,13 +22,13 @@ These overrides were contributed by CursedSilicon (Issue #122) and tested succes
 | `browser.cdn.aol.com` | Embedded AIM browser ads | Same IP |
 
 > 🧩 These can be implemented with **dnsmasq**, **Pi-hole**, or simple `/etc/hosts` entries.  
-> Replace `172.23.0.20` with the IP address of your Retro AIM Server instance.
+> Replace `172.23.0.20` with the IP address of your Open OSCAR Server instance.
 
 ---
 
 ## Important: BYOWP (“Bring Your Own Web Page”)
 
-Retro AIM Server does **not** include built-in hosting for any of the web pages referenced above (e.g. `aimtoday.aol.com`, `www.aim.com`, `browser.cdn.aol.com`).  
+Open OSCAR Server does **not** include built-in hosting for any of the web pages referenced above (e.g. `aimtoday.aol.com`, `www.aim.com`, `browser.cdn.aol.com`).  
 If a client requests those URLs, it expects to retrieve static HTML, images, or ads that the original AOL servers once provided.
 
 To preserve functionality or aesthetics:
