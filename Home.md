@@ -1,6 +1,6 @@
-# Welcome to Retro AIM Server
+# Welcome to Open OSCAR Server
 
-Retro AIM Server (RAS) is an open-source implementation of AOL Instant Messenger’s classic OSCAR protocol, bringing legacy AIM and ICQ clients back to life.  
+Open OSCAR Server (OOS) is an open-source server compatible with AIM, bringing legacy AIM and ICQ clients back to life.  
 - Note: This project is independent and [not affiliated with AOL or Yahoo](https://github.com/mk6i/retro-aim-server).
 ---
 
