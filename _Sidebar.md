@@ -1,4 +1,4 @@
-# Retro AIM Server Wiki
+# Open OSCAR Server Wiki
 
 - [[Home]]
 - [[Compatible Clients|Compatible Clients]]
@@ -7,9 +7,9 @@
 ---
 
 ## Quick Links
-- [Main Repository](https://github.com/mk6i/retro-aim-server)
-- [Issues & Bug Reports](https://github.com/mk6i/retro-aim-server/issues)
-- [Releases](https://github.com/mk6i/retro-aim-server/releases)
+- [Main Repository](https://github.com/mk6i/open-oscar-server)
+- [Issues & Bug Reports](https://github.com/mk6i/open-oscar-server/issues)
+- [Releases](https://github.com/mk6i/open-oscar-server/releases)
 
 ---
 
