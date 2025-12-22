@@ -10,7 +10,7 @@ These overrides were contributed by CursedSilicon (Issue #122) and tested succes
 
 | Hostname | Purpose / Notes | Example Target |
 |-----------|-----------------|----------------|
-| `www.aim.com` | AIM client homepage redirect | Your RAS host IP (e.g. `172.23.0.20`) |
+| `www.aim.com` | AIM client homepage redirect | Your OOS host IP (e.g. `172.23.0.20`) |
 | `www.aol.com` | Prevent client ad / portal errors | Same IP |
 | `aim-charts.pf.aol.com` | AIM statistics service | Same IP |
 | `aimtoday.aol.com` | “AIM Today” news / portal page | Same IP |
@@ -40,7 +40,7 @@ To preserve functionality or aesthetics:
 
 ## iChat Compatibility Notes
 
-- iChat was confirmed to authenticate successfully when `configuration.apple.com` resolves to your RAS host.  
+- iChat was confirmed to authenticate successfully when `configuration.apple.com` resolves to your OOS host.  
 - Redirecting the other AIM-related domains ensures that iChat’s background web calls complete cleanly (preventing timeout warnings).  
 - Other AIM/OSCAR-based clients — such as Pidgin, Trillian, GAIM, and Digsby — also benefit from these DNS overrides.
 
