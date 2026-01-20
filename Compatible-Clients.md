@@ -13,8 +13,10 @@ If you test others, please update this matrix or open an issue with your results
 | AIM | 1.0 – 7.5 | ✅ | Core functionality confirmed | — |
 | AIM 1.5 (Win 3.11 via Win32s) | 1.5 | ✅ | Confirmed working under Windows 3.11 | **CursedSilicon** |
 | AIM Lite | 1.2 | ⚠️ | Minor visual quirks | — |
+| AIM Lite | 0.33 | ⚠️ | Detects any incoming message as "Offline IM" | **veselcraft** |
 | AIM Triton | 1.5 | ⚠️ | Connects, limited OSCAR feature support | — |
 | ICQ | 2000b | ✅ | Offline messaging and chat confirmed | **CursedSilicon** |
+| QIP 2005 | build 8100 | ✅ | Offline messaging and chat confirmed | **veselcraft** |
 | Pidgin | 2.x | ✅ | Works using OSCAR | — |
 | Miranda IM | 0.10.80 | ❌ | Connects to `slogin.oscar.aol.com` (patched) but fails; may corrupt DB | **CursedSilicon** |
 
@@ -65,6 +67,7 @@ If you test others, please update this matrix or open an issue with your results
 | BeAIM | Windows / Mac | ✅ | Full OSCAR support | — |
 | TiK | Java | ⚠️ | Connects using TOC protocol | — |
 | AOL Mobile (legacy) | J2ME | ❌ | Not compatible | — |
+| Jimm Aspro | J2ME | ❌ | hangs on "waiting for motd" while logging in | **veselcraft** |
 
 ---
 
