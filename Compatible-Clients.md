@@ -65,10 +65,10 @@ If you test others, please update this matrix or open an issue with your results
 | Client | Platform | Works? | Notes | Tested By |
 |---------|-----------|--------|-------|-----------|
 | BeAIM | Windows / Mac | ✅ | Full OSCAR support | — |
+| Instantbird | Cross-platform | ✅ | Stable | **siohaza, CursedSilicon** |
 | TiK | Java | ⚠️ | Connects using TOC protocol | — |
 | AOL Mobile (legacy) | J2ME | ❌ | Not compatible | — |
 | Jimm Aspro | J2ME | ❌ | hangs on "waiting for motd" while logging in | **veselcraft** |
-
 ---
 
 ## 🧪 Untested / Unknown
@@ -80,7 +80,6 @@ If you’d like to contribute by testing one of these clients below, please reco
 | Adium X 0.89.1 | macOS 10.6 | — | Failed to launch | **CursedSilicon** |
 | iChat (10.7 Lion) | macOS | — | Untested | **CursedSilicon** |
 | Finch | Linux | — | OSCAR plugin unverified | **CursedSilicon** |
-| Instantbird | macOS / Win | — | Fails to start (dependency issues) | **CursedSilicon** |
 | Jitsi | Cross-platform | — | SIP/video only; AIM not supported | **CursedSilicon** |
 | Messages (beta) | macOS | — | Unverified | **CursedSilicon** |
 | Quiet Internet Pager | PDA | — | Unknown | **CursedSilicon** |
