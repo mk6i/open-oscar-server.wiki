@@ -17,8 +17,10 @@ If you test others, please update this matrix or open an issue with your results
 | AIM Triton | 1.5 | ⚠️ | Connects, limited OSCAR feature support | — |
 | ICQ | 2000b | ✅ | Offline messaging and chat confirmed | **CursedSilicon** |
 | QIP 2005 | build 8100 | ✅ | Offline messaging and chat confirmed, search and profile edit is broken | **veselcraft** |
+| QIP Infium | build 9044 | ✅ | Works fine including offline messaging and AIM Screennames | **veselcraft** |
 | Pidgin | 2.x | ✅ | Works using OSCAR | — |
 | Miranda IM | 0.10.80 | ❌ | Connects to `slogin.oscar.aol.com` (patched) but fails; may corrupt DB | **CursedSilicon** |
+| Agent@Mail.Ru | 5.3 | ✅ | Login, Contact list, Messages works. Limited to ICQ only, ignores any incoming message from AIM Screennames | **veselcraft** |
 
 ---
 
